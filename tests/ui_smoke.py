@@ -31,11 +31,10 @@ with sync_playwright() as p:
  page.locator('#coreOnly').wait_for()
  page.locator('#coreOnly').click()
  assert page.locator('.mini-card').count()==20
- for h in ['leaderboard','progress','efficiency','local','methodology','data']:
+ for h, heading in [('leaderboard','Model leaderboard'),('progress','Progress over time'),('efficiency','Efficiency & cost'),('local','Local model explorer'),('methodology','Transparent methodology'),('data','Open data & contributions')]:
   page.locator(f'#nav a[href="#{h}"]').click()
-  page.locator(f'#nav a.active[href="#{h}"]').wait_for()
-  page.wait_for_selector('h1')
-  assert page.locator('h1').count()==1
+  page.get_by_role('heading', name=heading, exact=True).wait_for()
+  assert page.locator('main h1').inner_text()==heading, h
  page.locator('#language').click()
  assert page.locator('html').get_attribute('dir')=='rtl'
  page.locator('#theme').click()
