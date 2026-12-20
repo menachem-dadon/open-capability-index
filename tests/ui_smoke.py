@@ -22,23 +22,26 @@ with sync_playwright() as p:
  page.locator('[data-select]').nth(1).check()
  page.locator('#goCompare').click()
  page.wait_for_url('**/#compare')
- assert 'Matched benchmark' in page.locator('h2').first.inner_text()
- page.locator('a[href="#custom"]').click()
+ page.get_by_role('heading', name='Matched benchmark comparison').wait_for()
+ page.locator('#nav a[href="#custom"]').click()
  page.wait_for_selector('[data-weight]')
  page.locator('[data-preset="coding"]').click()
  assert '40.0%' in page.locator('#w-coding').inner_text()
- page.locator('a[href="#benchmarks"]').click()
+ page.locator('#nav a[href="#benchmarks"]').click()
+ page.locator('#coreOnly').wait_for()
  page.locator('#coreOnly').click()
  assert page.locator('.mini-card').count()==20
  for h in ['leaderboard','progress','efficiency','local','methodology','data']:
-  page.locator(f'a[href="#{h}"]').click()
+  page.locator(f'#nav a[href="#{h}"]').click()
+  page.locator(f'#nav a.active[href="#{h}"]').wait_for()
   page.wait_for_selector('h1')
   assert page.locator('h1').count()==1
  page.locator('#language').click()
  assert page.locator('html').get_attribute('dir')=='rtl'
  page.locator('#theme').click()
  assert page.locator('html').get_attribute('data-theme')=='dark'
- page.locator('a[href="#overview"]').click()
+ page.locator('#nav a[href="#overview"]').click()
+ page.wait_for_selector('.bar')
  page.screenshot(path='/tmp/oci-he-dark.png',full_page=False)
  mobile=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,device_scale_factor=1)
  mobile.goto(url);mobile.wait_for_selector('.bar')
