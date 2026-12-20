@@ -1,0 +1,28 @@
+name: Validate open evidence
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/engine.test.mjs
+      - run: node scripts/validate.mjs --export
+      - run: node --check src/app.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Browser smoke checks
+        run: |
+          python -m http.server 8765 &
+          python tests/ui_smoke.py

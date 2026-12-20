@@ -1,0 +1,35 @@
+name: Submit benchmark evidence
+description: Propose a public benchmark result, with exact provenance.
+title: "[Result] "
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Exact model identifier and revision
+    validations:
+      required: true
+  - type: input
+    id: benchmark
+    attributes:
+      label: Benchmark name, version and split
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source URL (not AA)
+    validations:
+      required: true
+  - type: input
+    id: score
+    attributes:
+      label: Score, metric, and task count
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Harness, effort, tools, attempts, budgets, seed and precision
+      description: State unknown fields explicitly.
+    validations:
+      required: true

@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Anthropic",
+    "family": "Claude",
+    "color": "#da7757"
+  },
+  {
+    "name": "Google",
+    "family": "Gemini / Gemma",
+    "color": "#4285f4"
+  },
+  {
+    "name": "OpenAI",
+    "family": "GPT / Codex",
+    "color": "#0f9888"
+  },
+  {
+    "name": "xAI",
+    "family": "Grok",
+    "color": "#8793a5"
+  },
+  {
+    "name": "Meta",
+    "family": "Llama / Muse",
+    "color": "#4264e9"
+  },
+  {
+    "name": "Mistral",
+    "family": "Mistral / Magistral",
+    "color": "#ed9230"
+  },
+  {
+    "name": "Amazon",
+    "family": "Nova / Ergo",
+    "color": "#d98226"
+  },
+  {
+    "name": "Microsoft",
+    "family": "Phi / MAI",
+    "color": "#298fd0"
+  },
+  {
+    "name": "Cohere",
+    "family": "Command",
+    "color": "#9b70dc"
+  },
+  {
+    "name": "IBM",
+    "family": "Granite",
+    "color": "#4778bd"
+  },
+  {
+    "name": "Perplexity",
+    "family": "Sonar",
+    "color": "#1597af"
+  },
+  {
+    "name": "AI21",
+    "family": "Jamba",
+    "color": "#7f79aa"
+  },
+  {
+    "name": "DeepSeek",
+    "family": "DeepSeek",
+    "color": "#4b7bec"
+  },
+  {
+    "name": "Moonshot AI",
+    "family": "Kimi",
+    "color": "#8669da"
+  },
+  {
+    "name": "Alibaba",
+    "family": "Qwen",
+    "color": "#8054dc"
+  },
+  {
+    "name": "Z.ai / Zhipu",
+    "family": "GLM",
+    "color": "#3c9a8c"
+  },
+  {
+    "name": "MiniMax",
+    "family": "MiniMax",
+    "color": "#c851a8"
+  },
+  {
+    "name": "Tencent",
+    "family": "Hunyuan / Hy",
+    "color": "#26a1bb"
+  },
+  {
+    "name": "Baidu",
+    "family": "ERNIE",
+    "color": "#da6565"
+  },
+  {
+    "name": "StepFun",
+    "family": "Step",
+    "color": "#6976e1"
+  },
+  {
+    "name": "InclusionAI / Ant",
+    "family": "Ling / Ring",
+    "color": "#2b9a86"
+  },
+  {
+    "name": "Xiaomi",
+    "family": "MiMo",
+    "color": "#fb8b41"
+  },
+  {
+    "name": "Upstage",
+    "family": "Solar",
+    "color": "#f2b743"
+  },
+  {
+    "name": "LG AI Research",
+    "family": "EXAONE",
+    "color": "#b34376"
+  },
+  {
+    "name": "OpenBMB",
+    "family": "MiniCPM",
+    "color": "#457eae"
+  },
+  {
+    "name": "Nanbeige",
+    "family": "Nanbeige",
+    "color": "#6898d7"
+  },
+  {
+    "name": "NVIDIA",
+    "family": "Nemotron",
+    "color": "#65a441"
+  },
+  {
+    "name": "Ai2",
+    "family": "OLMo",
+    "color": "#439e9d"
+  },
+  {
+    "name": "TII",
+    "family": "Falcon",
+    "color": "#96a857"
+  },
+  {
+    "name": "Liquid AI",
+    "family": "LFM",
+    "color": "#6e8be0"
+  },
+  {
+    "name": "Dicta",
+    "family": "DictaLM",
+    "color": "#7299cb"
+  },
+  {
+    "name": "Swiss AI",
+    "family": "Apertus",
+    "color": "#de6868"
+  },
+  {
+    "name": "Thinking Machines Lab",
+    "family": "Inkling",
+    "color": "#781e9a"
+  },
+  {
+    "name": "K2 / Horizon",
+    "family": "K2 / Horizon",
+    "color": "#8075ba"
+  },
+  {
+    "name": "XSpark",
+    "family": "XSpark",
+    "color": "#e3a24e"
+  },
+  {
+    "name": "Nex",
+    "family": "Nex",
+    "color": "#6079bc"
+  },
+  {
+    "name": "VibeThinker",
+    "family": "VibeThinker",
+    "color": "#839962"
+  },
+  {
+    "name": "G9V3",
+    "family": "G9V3",
+    "color": "#8b7eab"
+  },
+  {
+    "name": "ByteDance",
+    "family": "Seed / Doubao",
+    "color": "#4786a6"
+  },
+  {
+    "name": "Reflection AI",
+    "family": "Beam",
+    "color": "#737d8d"
+  },
+  {
+    "name": "GitHub",
+    "family": "Copilot",
+    "color": "#82939e"
+  },
+  {
+    "name": "Subquadratic",
+    "family": "SubQ",
+    "color": "#917ac9"
+  },
+  {
+    "name": "Sakana AI",
+    "family": "Sakana",
+    "color": "#879f9a"
+  },
+  {
+    "name": "Nous Research",
+    "family": "Hermes",
+    "color": "#977bb3"
+  },
+  {
+    "name": "Essential AI",
+    "family": "Essential",
+    "color": "#aa8b72"
+  },
+  {
+    "name": "01.AI",
+    "family": "Yi",
+    "color": "#808fad"
+  },
+  {
+    "name": "InternLM",
+    "family": "InternLM",
+    "color": "#8c9b7f"
+  },
+  {
+    "name": "Baichuan",
+    "family": "Baichuan",
+    "color": "#bc9478"
+  }
+]

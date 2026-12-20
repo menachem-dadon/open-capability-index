@@ -1,0 +1,58 @@
+{
+  "version": "1.0-rc1",
+  "status": "pilot",
+  "date": "2026-12-20",
+  "provisional_min_coverage": 75,
+  "minimum_category_coverage": 50,
+  "categories": [
+    {
+      "id": "coding",
+      "en": "Coding & development",
+      "he": "תכנות ופיתוח",
+      "weight": 20
+    },
+    {
+      "id": "agents",
+      "en": "Agentic capability",
+      "he": "סוכנים וכלים",
+      "weight": 20
+    },
+    {
+      "id": "reasoning",
+      "en": "Reasoning & mathematics",
+      "he": "חשיבה ומתמטיקה",
+      "weight": 18
+    },
+    {
+      "id": "knowledge",
+      "en": "Knowledge & science",
+      "he": "ידע ומדע",
+      "weight": 15
+    },
+    {
+      "id": "work",
+      "en": "Instruction & practical work",
+      "he": "הנחיות ועבודה מעשית",
+      "weight": 12
+    },
+    {
+      "id": "factual",
+      "en": "Factual accuracy",
+      "he": "דיוק עובדתי",
+      "weight": 5
+    },
+    {
+      "id": "context",
+      "en": "Long context",
+      "he": "הקשר ארוך",
+      "weight": 5
+    },
+    {
+      "id": "languages",
+      "en": "Multilingual",
+      "he": "רב־לשוניות",
+      "weight": 5
+    }
+  ],
+  "notes": "Proposed fixed weights. No official production rank until pilot and canonical protocol audit are complete."
+}

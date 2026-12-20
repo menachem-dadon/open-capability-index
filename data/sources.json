@@ -1,0 +1,92 @@
+{
+  "terminal": {
+    "name": "Harbor Hub — Terminal-Bench 4.1",
+    "url": "https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench",
+    "type": "benchmark",
+    "note": "Official public leaderboard. Board label 4.1; per-run revision, harness versions and budgets may differ."
+  },
+  "spreadsheet": {
+    "name": "SpreadsheetBench 2 Verified: task outcomes",
+    "url": "https://spreadsheetbench.github.io/leaderboard/",
+    "type": "benchmark",
+    "note": "Exact passed / 247, mini-swe-agent, Excel, native maximum effort. Counts transcribed; percentages calculated without rounding before display."
+  },
+  "hle": {
+    "name": "CAIS & Scale — Introducing HLE-Diamond",
+    "url": "https://www.lastexam.ai/blog/hle-diamond",
+    "type": "benchmark",
+    "note": "Full mixed-modality 1,000 tasks, no tools, high reasoning, 128k output cap. Not text-only."
+  },
+  "swe": {
+    "name": "Scale Labs — SWE-Bench Pro V2, Full",
+    "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
+    "type": "benchmark",
+    "note": "Full board. Mixed harnesses, effort and budgets. Scores are source-reported; no strict OCI admission."
+  },
+  "math": {
+    "name": "MathArena — expected performance",
+    "url": "https://matharena.ai/",
+    "type": "benchmark",
+    "note": "Published estimates use IRT imputation; not eligible for the index."
+  },
+  "ds1214": {
+    "name": "DeepSeek V4.1 Flash 1214 model card",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "type": "vendor",
+    "note": "Self-reported; selected non-AA, public-benchmark candidates. OSWorld offline only."
+  },
+  "ds41": {
+    "name": "DeepSeek V4.1 Flash model card",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "type": "vendor",
+    "note": "Instruct results reported by vendor; max reasoning. Base-model results not mixed."
+  },
+  "kimi": {
+    "name": "Moonshot — Kimi K3.1 Pro model card",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "type": "vendor",
+    "note": "Model card published numbers; only mapped public test candidates, no AA scores."
+  },
+  "qwenq": {
+    "name": "QDA Lab Qwen4 quantization comparison",
+    "url": "https://huggingface.co/qda-lab/QDA-Qwen4-35B-A3B-Q4-GGUF",
+    "type": "community",
+    "note": "Third-party reported BF16 baseline and quantized variants. Protocol insufficient for canonical admission."
+  },
+  "qwen": {
+    "name": "Qwen4-35B-A3B model card",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "type": "vendor",
+    "note": "Metadata only; 35B backbone + 20B ngram + 2B MTP."
+  },
+  "liquid24": {
+    "name": "Liquid AI — LFM2.5-24B-A2B evaluation",
+    "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
+    "type": "vendor",
+    "note": "Vendor comparison table; non-AA source-derived values only."
+  },
+  "liquid350": {
+    "name": "Liquid AI — LFM2.5-350M evaluation",
+    "url": "https://huggingface.co/LiquidAI/LFM2.5-350M",
+    "type": "vendor",
+    "note": "Vendor evaluation; benchmark configurations and variants differ."
+  },
+  "nvidia": {
+    "name": "NVIDIA Nemotron 3.5 Bolt 74B BF16",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16",
+    "type": "vendor",
+    "note": "Vendor comparison. Quantized and BF16 results separate."
+  },
+  "nanbeige": {
+    "name": "Nanbeige4.3-33B evaluation submission",
+    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B/discussions/30",
+    "type": "vendor",
+    "note": "Reported model-card data. No independent evaluation implied."
+  },
+  "minimax": {
+    "name": "MiniMax M3.1 Flash model card",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+    "type": "vendor",
+    "note": "Vendor table; skip AA and unmapped benchmarks."
+  }
+}
