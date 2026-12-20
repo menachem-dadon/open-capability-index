@@ -1,4 +1,6 @@
-# OCI methodology v1.0-rc1 (2026-12-20)
+# OCI methodology — full index and original pilot (2026-12-20)
+
+**Current research release:** [1.0-rc2 research audit](research-rc2.md) supersedes rc1 coverage statements below. It calculates a four-test fixed-panel score using 25 of the original 100 points; the full 20-test methodology and weights remain unchanged. The documents retain the pilot context for auditability.
 
 ## Scope and limitations
 

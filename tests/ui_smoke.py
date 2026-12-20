@@ -2,13 +2,19 @@ from playwright.sync_api import sync_playwright
 import sys, os
 url=sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:8765/'
 with sync_playwright() as p:
- browser=p.chromium.launch(args=['--no-sandbox'])
+ browser=p.chromium.launch(args=['--no-sandbox'], executable_path=os.getenv('OCI_CHROMIUM') or None)
  page=browser.new_page(viewport={'width':1440,'height':1000})
  errors=[]
  page.on('pageerror',lambda e:errors.append(str(e)))
- page.goto(url)
+ page.goto(url,wait_until='domcontentloaded')
  page.wait_for_selector('.bar')
- assert page.locator('.bar').count()==20
+ assert 0 < page.locator('.bar').count() <= 20
+ assert 'OCI research score' in page.locator('.panel-head h2').first.inner_text()
+ page.locator('#metric').select_option('recent')
+ assert page.locator('.bar-label').filter(has_text='DeepSeek V4.1 Flash 1214').count()==1
+ page.locator('#metric').select_option('knowledge')
+ assert page.locator('.bar-label').filter(has_text='GPT-6.3 Astra').count()==1
+ page.locator('#metric').select_option('headline')
  assert page.locator('h1').inner_text().startswith('AI model intelligence')
  page.screenshot(path='/tmp/oci-desktop.png',full_page=False)
  page.locator('#metric').select_option('terminal-41')

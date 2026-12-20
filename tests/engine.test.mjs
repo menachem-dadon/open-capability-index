@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {scoreModel,commonBenchmarks,validateData,getWeights,canonicalResults,csv} from '../src/engine.mjs';
+import {scoreModel,scoreProfile,commonBenchmarks,validateData,getWeights,canonicalResults,csv} from '../src/engine.mjs';
 const d={methodology:{status:'final',provisional_min_coverage:75,minimum_category_coverage:50,categories:[{id:'x',weight:80},{id:'y',weight:20}]},providers:[{name:'P'}],models:['a','b','c','d'].map(id=>({id,provider:'P',access:'unknown'})),benchmarks:[{id:'x',category:'x',weight:80,url:'https://example.com',canonical:{protocol:'p',version:'1',metric:'accuracy'}},{id:'y',category:'y',weight:20,url:'https://example.com',canonical:{protocol:'p',version:'1',metric:'accuracy'}}],sources:{s:{url:'https://example.com'}},results:[]};
 const result=(model,benchmark,score,props={})=>({id:model+benchmark,model,benchmark,score,source:'s',source_url:'https://example.com',eligible:true,track:'maximum',protocol:'p',version:'1',metric:'accuracy',verification:'benchmark',...props});
 d.results=[result('a','x',70),result('b','x',80),result('b','y',50),result('d','x',0),result('a','y',100,{eligible:false,verification:'vendor'})];
@@ -19,4 +19,10 @@ assert.match(csv([{a:'x,y',b:'"'}]),/"x,y"/);
 const bad=structuredClone(d);bad.results.push(result('a','x',100,{id:'another'}));assert.throws(()=>validateData(bad),/Duplicate canonical/);
 const mismatch=structuredClone(d);mismatch.results[0].protocol='different';assert.throws(()=>validateData(mismatch),/Ineligible canonical/);
 const pilot=structuredClone(d);pilot.methodology.status='pilot';assert.equal(scoreModel(pilot,'b').official,false);
+d.methodology.headline_panel=['x','y'];d.methodology.profiles={one:['x']};
+assert.equal(scoreProfile(d,'a').rankable,false);
+assert.equal(scoreProfile(d,'a').score,null);
+assert.ok(Math.abs(scoreProfile(d,'b').score-74)<1e-8);
+assert.deepEqual(scoreProfile(d,'a').missing,['y']);
+assert.equal(scoreProfile(d,'a','one').score,70);
 console.log('All engine tests passed.');

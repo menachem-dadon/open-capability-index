@@ -81,3 +81,11 @@ export function csv(rows){
   const str=x=>{const s=x==null?'':typeof x==='object'?JSON.stringify(x):String(x);return '"'+s.replaceAll('"','""')+'"'};
   return [fields.map(str).join(','),...rows.map(r=>fields.map(f=>str(r[f])).join(','))].join('\n');
 }
+
+// Research profiles have fixed columns and weights; incomplete rows must never acquire a rank.
+export function scoreProfile(data,modelId,profile='headline'){
+  const ids=profile==='headline'?data.methodology.headline_panel:data.methodology.profiles?.[profile];
+  if(!ids?.length)throw Error('Unknown research profile: '+profile);
+  const s=scoreModel(data,modelId,{restrict:new Set(ids)});
+  return {...s,profile,score:s.full?s.observed:null,rankable:s.full,missing:ids.filter(id=>!canonicalResults(data,modelId).has(id))};
+}

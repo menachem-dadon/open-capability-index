@@ -2,7 +2,7 @@
 
 Independent, public-benchmark AI comparison and deliberately conservative composite methodology.
 
-**Current status: 1.0-rc1 research preview — not an official complete ranking.** The default vertical chart is SpreadsheetBench 2 Verified (published task outcomes, 247 tasks). Each score links to its original source. The proposed 20-test OCI core has fixed weights totaling 100%, but only one candidate canonical protocol has been imported. Official composite ranks remain disabled until the protocol/coverage pilot is completed. Missing data is never imputed or counted as failure. Watchlist records are explicitly unverified and are not model-release claims.
+**Current status: 1.0-rc2 research release — a calculated, fixed-panel ranking, not the full OCI.** The default chart ranks records with complete evidence on the same four benchmark columns: GPQA Diamond (5 original points), SimpleQA Verified (5), SpreadsheetBench 2 Verified (6), and the September 2026 MathArena arXiv competition (9). The total is 25 of the original 100 OCI points, normalized to 100 only for a complete panel. The original 20-test weights remain unchanged. Two additional fixed profiles cover recent releases and factual/science knowledge. Missing evidence is neither scored zero nor estimated, and incomplete records have no profile rank. See [the research audit](docs/research-rc2.md) for source protocols, licenses, coverage, shortcomings, and exact reconstruction instructions.
 
 ## Website
 
@@ -31,6 +31,8 @@ The scheduled GitHub Action generates a review queue from public Hugging Face mo
 - src/: dependency-free deterministic scoring, validation, static interactive site.
 - scripts/: historical seed, validation/exports, safe append-only importer, model-card discovery.
 - docs/METHODOLOGY.md: formal method and limitations.
+- docs/research-rc2.md: research audit and provenance.
+- scripts/research_import.py: reconstruction of this release from frozen public-source downloads.
 - CONTRIBUTING.md: provenance requirements and review process.
 
-The source snapshots are hand-curated transcriptions of published numbers, not our own evaluations. Data source ownership/licensing remains with respective providers; no raw benchmark questions, answers, or restricted datasets are redistributed. Code is MIT-licensed.
+The source snapshots contain programmatically imported and hand-curated published numbers, not our own evaluations. Data source ownership/licensing remains with respective providers; no raw benchmark questions, answers, or restricted datasets are redistributed. Code is MIT-licensed.
